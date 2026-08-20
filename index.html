@@ -1,135 +1,162 @@
-/* ===========================
-   GLOBAL STYLES
-   =========================== */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmallBizBoost RI – Formation Climate Estimator</title>
 
+<style>
+/* ===========================
+   GLOBAL
+=========================== */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     background: #f4f6f9;
     color: #333;
 }
-
 h1, h2, h3 {
     margin: 0;
-    padding: 0;
 }
 
 /* ===========================
    HEADER
-   =========================== */
-
+=========================== */
 header {
     background: #003366;
     color: white;
-    padding: 30px;
+    padding: 40px 20px;
     text-align: center;
 }
-
 header h1 {
-    font-size: 32px;
+    font-size: 36px;
     font-weight: bold;
 }
-
 header p {
     font-size: 18px;
-    margin-top: 8px;
+    margin-top: 10px;
 }
 
 /* ===========================
-   MAIN CONTAINER
-   =========================== */
-
+   CONTAINER
+=========================== */
 .container {
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 30px auto;
     padding: 20px;
 }
 
 /* ===========================
-   CONTENT SECTIONS
-   =========================== */
-
+   SECTION CARD
+=========================== */
 .section {
     background: white;
-    padding: 25px;
-    border-radius: 10px;
-    margin-bottom: 25px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
-
 .section h2 {
     color: #003366;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
-
 .section h3 {
     color: #003366;
-    margin-top: 20px;
+    margin-top: 25px;
 }
 
 /* ===========================
-   TABLES
-   =========================== */
+   GRID LAYOUT
+=========================== */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
 
+/* ===========================
+   TABLE
+=========================== */
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
 }
-
 table th, table td {
     border: 1px solid #ccc;
     padding: 12px;
-    text-align: left;
     font-size: 15px;
 }
-
 table th {
     background: #e8eef7;
-    font-weight: bold;
 }
 
 /* ===========================
    SCORE BOX
-   =========================== */
-
+=========================== */
 .score-box {
     background: #ffe6e6;
     padding: 20px;
     border-left: 6px solid #cc0000;
-    margin-top: 20px;
     border-radius: 6px;
+    margin-top: 20px;
 }
-
 .score-box h3 {
     margin-top: 0;
 }
 
 /* ===========================
-   LISTS
-   =========================== */
-
-ul {
-    margin-top: 15px;
-    padding-left: 20px;
-}
-
-ul li {
-    margin-bottom: 8px;
+   CATEGORY BARS
+=========================== */
+.category-bar {
+    background: #003366;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
 }
 
 /* ===========================
    FOOTER
-   =========================== */
-
+=========================== */
 footer {
     background: #003366;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 25px;
     margin-top: 40px;
 }
-
 footer p {
-    margin: 5px 0;
+    margin: 6px 0;
 }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SmallBizBoost RI</h1>
+    <p>Rhode Island Formation Climate Estimator</p>
+</header>
+
+<div class="container">
+
+    <!-- YOUR PLAN -->
+    <div class="section">
+        <h2>Your Plan</h2>
+
+        <div class="grid-2">
+            <div><strong>County:</strong> Providence County</div>
+            <div><strong>Business Type:</strong> Food & Beverage</div>
+            <div>
